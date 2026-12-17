@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8e8">
+  <title>Emu Commando</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Emu Commando homepage">
+      <img src="assets/logo.jpeg" alt="Emu Commando Logo" class="brand-logo">
+      <span>Emu Commando</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" type="button"
+            aria-label="Switch to dark mode" aria-pressed="false">
+      <span class="toggle-icon sun" aria-hidden="true">☼</span>
+      <span class="toggle-track"><span class="toggle-thumb"></span></span>
+      <span class="toggle-icon moon" aria-hidden="true">☾</span>
+    </button>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <h1 id="heroTitle">Emu Commando</h1>
+        <p class="hero-description">Our based as hell videos.</p>
+        <span class="hero-line" aria-hidden="true"></span>
+      </div>
+      <span class="hero-shape shape-one" aria-hidden="true"></span>
+      <span class="hero-shape shape-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="videos-section" aria-labelledby="videosTitle">
+      <div class="section-heading">
+        <span class="heading-marker" aria-hidden="true"></span>
+        <div>
+          <h2 id="videosTitle">Videos</h2>
+        </div>
+      </div>
+
+      <div class="video-grid">
+        <!-- VIDEO CARD 1: Replace VIDEO_ID_1 with the ID from your unlisted YouTube URL. -->
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/zLoVsjT-mdY?si=OOwxlVwfQhLPtCph"
+              title="Lads Plays | Roblox"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <h3>Lads Plays | Roblox</h3>
+            <p>First ever roblox video.</p>
+          </div>
+        </article>
+
+        <!-- VIDEO CARD 2: Duplicate this article to add more videos. -->
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/CMk01jzp3vE?si=6mwyy8I0d8YGhOt1"
+              title="Fishing"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <h3>Fishing with the lads | Roblox</h3>
+            <p>Irfan's autism</p>
+          </div>
+        </article>
+
+        <!-- VIDEO CARD 3: Replace the title and note directly in this HTML. -->
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/pVOeb0LHaAc?feature=shared"
+              title="I really wanna stay in this call"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <h3>I really wanna stay in this call</h3>
+            <p>Mirmir Danish.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="car-lane" id="carLane" aria-label="Interactive car track">
+    <img
+      class="yaris-car"
+      id="yarisCar"
+      src="assets/yaris-cross.png"
+      alt="White facelifted Toyota Yaris Cross. Drag the car to move it."
+      draggable="false"
+      tabindex="0"
+      role="img">
+    <span class="car-lane-line" aria-hidden="true"></span>
+  </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-rule" aria-hidden="true"></span>
+    <p>© <span id="currentYear">2026</span> Emu Commando. All rights reserved.</p>
+    <span class="footer-rule" aria-hidden="true"></span>
+  </footer>
+</body>
+</html>
